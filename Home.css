@@ -1,0 +1,309 @@
+* {
+    margin:0;
+    padding:0;
+
+}
+
+
+
+body {
+    background: url("../assets/Background.png" ) no-repeat center center fixed  ;
+    background-size: cover;
+
+
+}
+
+.logo {
+    margin-top: 3px;
+    margin-left: 15px;
+
+
+}
+.logo a{
+    text-decoration:none;
+    color: #fff; 
+    font-family: sans-serif;
+    font-size:60px; 
+
+}
+.header{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+
+.menu-child   {
+    display:flex;
+    list-style-type: none;
+
+
+
+}
+.menu-child li{
+    margin-top: 15px;
+    margin-right:11px;
+
+
+
+    
+}
+.menu-child a {
+    
+    font-family: sans-serif;
+    text-decoration: none;
+    margin-right:25px;
+    font-size:2.5rem;
+    position: relative;
+    color:#fff;
+}
+.menu-child a:hover {
+    background-color:  #ed4c4c;
+    color:#fff;
+    border-radius: 10px;
+    border: 2px solid #ed4c4c;
+    box-shadow: 0 0 5px 5px #ed4c4c ;
+}
+
+
+.menu-child a::after {
+    content:"";
+    width:100%;
+    height:4px;
+    position: absolute;
+    background-color:#fff ;
+    padding-top:1px;
+    left:0;
+    bottom:-6px;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.menu-child a:hover::after {
+    transform: scaleX(1);
+    background-color: #fff;
+    
+}
+
+#no-underline a{
+    border:3px solid #fff;
+    background-color: #ff8080;
+    border-radius: 15px;
+}
+
+
+#no-underline a::after {
+    content: none;
+}
+
+ 
+
+#no-effects a::after{
+    content:none;
+    
+}
+
+
+
+
+i{
+    font-size:25px;
+    padding:17px;
+
+}
+.communication{
+    margin-top: 15px;
+}
+
+#fb{
+    border: 2px solid #fff;
+    color:#fff; 
+    background-color:transparent;
+    border-radius: 30px;
+}
+#ytb{
+    border: 2px solid #fff;
+    color:#fff;
+    background-color:transparent;
+    border-radius: 30px;
+}
+#dis {
+    border: 2px solid #fff;
+    color:#fff;
+    background-color:transparent;
+    border-radius: 30px;
+}
+#insta {
+    border: 2px solid #fff;
+    color:#fff;
+    background-color:transparent;
+    border-radius: 30px;
+}
+
+
+#fb:hover{
+    color:blue;
+}
+
+#ytb:hover{
+    border: 2px solid red;
+    color:red;
+}
+#dis:hover{
+    border: 2px solid blueviolet;
+    color:blueviolet;
+}
+#insta:hover{
+    border:2px solid #fa56b6;
+    color:#fa56b6;
+}
+
+.Introduce {
+    
+    width:260px;
+    height:400px;
+    border:2px solid #fff;
+    background-color: rgba(0,0,0,0.3);
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 0 5px 10px #fff;
+    backdrop-filter: blur(15px);
+    
+
+}
+
+.body {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:-400px;
+    padding:150px;
+
+}
+
+ .Introduce button {
+    width:230px;
+    height:50px;
+    color:white;
+    font-family: sans-serif;
+    font-size:20px;
+    background-color:#ed4c71;
+    border-radius: 10px;
+    margin-top: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 5px 10px #ed4c71;
+    border:2px solid #fff;
+   
+}
+.Introduce button:hover{
+    color:40px;
+    background-color:#ed4c4c;
+    box-shadow: 0 0 5px 10px #ff8080;
+    color:#fff;
+}
+p{
+    font-size:19px;
+}
+.slide-show{  
+    display: flex;
+    width:500px;   
+    height: 400px; 
+    border-radius: 15px;
+    margin:0 auto;
+    margin-top: 100px;
+    margin-right: 100px;
+    border: 2px solid #fff;
+    box-shadow: 0 0 10px 10px #fff;
+    overflow:hidden;
+
+
+}
+.img {
+    border-radius: 15px;
+}
+.list-imgs{
+    display:flex;
+    transition: transform 0.75s;
+}
+
+.welcome{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin:0 auto;
+}
+.weltext{
+    width: 500px;
+    height: 400px;
+   
+    border-radius: 20px;
+    border: 2px solid #fff;
+    box-shadow: 0 0 10px 10px #fff;
+    backdrop-filter: blur(10px);
+    position: relative;
+    margin:0 auto;
+    bottom:-92px;
+    
+
+    
+
+
+}
+p {
+    margin-top: 20px;
+    font-family: sans-serif;
+    text-shadow: 10px 5px 16px #4176fa ;
+    font-size: 20px;
+    color:#fff;
+
+}
+
+h1{
+    color:#fff;
+    background-color: #ed4c71;
+    box-shadow: 0 0 5px 5px #fff ;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    font-size: 40px;
+
+}
+h1:hover {
+    background-color: #ed4c4c;
+    color:#fff;
+}
+
+
+
+#scrollButton  {
+    font-size:20px;
+    border-radius: 10px;
+    background-color: #ed4c71;
+    color:#fff;
+    position: relative;
+    top:500px;
+    left:655px;
+}
+#scrollButton1 {
+    font-size:20px;
+    border-radius: 10px;
+    background-color: #ed4c71;
+    color:#fff;
+    position: relative;
+    left:1280px;
+}
+
+#scrollButton:hover  {
+    background-color: #f30000;
+    color:#fff;
+    border-radius: 10px;
+}
+#scrollButton1:hover{
+    background-color: #f30000;
+    color:#fff;
+    border-radius: 10px;
+}
+#scrollButton i , #scrollButton1 i{
+    border-radius: 10px;
+}
